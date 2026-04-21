@@ -15,7 +15,10 @@ namespace TaskFlow
             
             if (opcion == "1")
             {
-                Console.WriteLine("Funcionalidad: Crear Tarea (En desarrollo...)");
+                // Paso 2: Implementar la captura del nombre
+                Console.Write("Ingrese el nombre de la nueva tarea: ");
+                string nombreTarea = Console.ReadLine();
+                Console.WriteLine("Tarea '" + nombreTarea + "' capturada con éxito.");
             }
         }
     }
